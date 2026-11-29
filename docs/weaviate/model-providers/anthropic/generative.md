@@ -157,6 +157,10 @@ Configure the following generative parameters to customize the model behavior.
 
 </Tabs>
 
+:::caution Sampling parameters retired by Anthropic
+Anthropic removed the `temperature`, `top_p`, and `top_k` parameters in API version `2026-10-21`; requests under that version setting them fail with a 400 error. In earlier API versions (Weaviate pins `2023-06-01`), Anthropic also returns a 400 when they are set to non-default values on Claude 4.7 and later models. Omit these parameters and use prompting to guide model behavior. See the [Anthropic deprecations page](https://platform.claude.com/docs/about-claude/model-deprecations#api-parameter-deprecations) for details.
+:::
+
 For further details on model parameters, see the [Anthropic API documentation](https://www.anthropic.com/docs).
 
 ## Select a model at runtime
