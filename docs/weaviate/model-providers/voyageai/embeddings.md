@@ -348,7 +348,7 @@ The server default is `voyage-3`.
 See the [Voyage AI embeddings documentation](https://docs.voyageai.com/docs/embeddings) for the list of available models.
 
 :::note Contextual embeddings
-The `voyage-context-3` model uses Voyage AI's [contextual embeddings API](https://docs.voyageai.com/docs/contextualized-chunk-embeddings). When you configure this model, Weaviate automatically routes requests to the `/contextualizedembeddings` endpoint.
+The `voyage-context-4` model uses Voyage AI's [contextual embeddings API](https://docs.voyageai.com/docs/contextualized-chunk-embeddings). When you configure this model, Weaviate automatically routes requests to the `/contextualizedembeddings` endpoint.
 :::
 
 ## Further resources

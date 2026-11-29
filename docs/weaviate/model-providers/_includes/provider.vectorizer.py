@@ -1339,7 +1339,7 @@ client.collections.create(
             name="title_vector",
             source_properties=["title"],
             # Further options
-            # model="voyage-3.5-lite"
+            # model="voyage-4-lite"
             # base_url="<custom_voyageai_url>",
             # truncate=True,
             # dimensions=512,
@@ -1444,8 +1444,7 @@ client.collections.create(
             ],
             # Further options
             # model="voyage-multimodal-3.5",
-            # truncation="true",  # or "false",
-            # output_encoding="base64", # or "null"
+            # truncation=True,  # or False,
             # base_url="<custom_voyageai_url>"
         )
     ],

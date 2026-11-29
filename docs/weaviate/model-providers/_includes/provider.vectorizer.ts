@@ -1287,7 +1287,7 @@ await client.collections.create({
       name: 'title_vector',
       sourceProperties: ['title'],
       // Further options
-      // model: 'voyage-3.5-lite',
+      // model: 'voyage-4-lite',
       // baseURL: '<custom_voyageai_url>',
       // truncate: true
       // dimensions: 512
@@ -1419,7 +1419,6 @@ await client.collections.create({
       // Further options
       model: "voyage-multimodal-3.5",
       truncate: true,  // or false
-      // outputEncoding: "base64"  // or "null"
       // baseURL: "<custom_voyageai_url>"
     })],
     // highlight-end

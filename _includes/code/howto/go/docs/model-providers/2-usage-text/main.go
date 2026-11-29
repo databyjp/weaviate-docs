@@ -1083,7 +1083,7 @@ func main() {
 					"text2vec-voyageai": map[string]interface{}{
 						"properties": []string{"title"},
 						// "model":            "voyage-3-lite",
-						// "base_url":         "<custom-voyageai-url>",
+						// "baseURL":          "<custom-voyageai-url>",
 						// "truncate":         true,
 					},
 				},

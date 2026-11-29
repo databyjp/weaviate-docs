@@ -312,6 +312,10 @@ Weaviate does not validate the model name, so you can set any model that your Vo
 
 The server default is `voyage-multimodal-3`.
 
+:::caution
+The default model `voyage-multimodal-3` is a legacy model. Voyage AI lists it with deprecation 2027-06-30 and retirement 2027-12-01. To use a current model, set `model` explicitly, for example to `voyage-multimodal-3.5`.
+:::
+
 See the [Voyage AI multimodal embeddings page](https://docs.voyageai.com/docs/multimodal-embeddings) for the list of available models.
 
 :::info Video support
