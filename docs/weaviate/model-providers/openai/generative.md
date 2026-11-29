@@ -163,7 +163,7 @@ Configure the following generative parameters to customize the model behavior.
 
 </Tabs>
 
-Two additional parameters are available for reasoning models such as the `gpt-5` family. They were added in `v1.33.0`, and backported to `v1.31.15` and `v1.32.9`:
+Two additional parameters are available for reasoning models such as `gpt-6.1-sol`. They were added in `v1.33.0`, and backported to `v1.31.15` and `v1.32.9`:
 
 - `reasoningEffort`: How much reasoning the model does before it answers. One of `minimal`, `low`, `medium`, or `high`. If not set, the model provider default applies.
 - `verbosity`: How detailed the generated answer is. One of `low`, `medium`, or `high`. If not set, the model provider default applies.

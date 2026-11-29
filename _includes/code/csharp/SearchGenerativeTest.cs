@@ -54,7 +54,7 @@ public class SearchGenerativeTest : IDisposable
         var response = await reviews.Generate.NearText(
             query => query("a sweet German white wine").TargetVectorsMinimum("title_country"),
             limit: 2,
-            provider: new Providers.OpenAI { Model = "gpt-5-mini" },
+            provider: new Providers.OpenAI { Model = "gpt-6.1-terra" },
             singlePrompt: new SinglePrompt("Translate this into German: {review_body}"),
             // highlight-start
             groupedTask: new GroupedTask("Summarize these reviews")
@@ -220,7 +220,7 @@ public class SearchGenerativeTest : IDisposable
             {
                 Debug = true,
             },
-            provider: new Providers.OpenAI { ReturnMetadata = true, Model = "gpt-5-mini" }
+            provider: new Providers.OpenAI { ReturnMetadata = true, Model = "gpt-6.1-terra" }
         // highlight-end
         );
 

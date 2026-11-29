@@ -97,7 +97,7 @@ client.collections.create(
     ),
 
     generative_config=wc.Configure.Generative.openai(
-        model="gpt-4o-mini" # select model, default is gpt-3.5-turbo
+        model="gpt-6-luna" # select model, default is gpt-3.5-turbo
     ),
 
     properties=[ # defining properties (data schema) is optional

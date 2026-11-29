@@ -264,7 +264,7 @@ public class LlmsTxtTest
             var response = await movies.Generate.NearText(
                 "science fiction",
                 limit: 2,
-                provider: new Providers.OpenAI { Model = "gpt-4o-mini" },
+                provider: new Providers.OpenAI { Model = "gpt-6-luna" },
                 singlePrompt: new SinglePrompt("Write a one-line tagline for {title}"),
                 groupedTask: new GroupedTask("In one sentence, what common theme do these movies share?"));
 

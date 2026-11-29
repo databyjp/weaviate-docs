@@ -66,7 +66,7 @@ def chat_openai(
 ):
     conversation_history.append({"role": "user", "content": user_message})
     response = openai_client.chat.completions.create(
-        model="gpt-4o",
+        model="gpt-6-luna",
         messages=[{"role": "system", "content": system_prompt}] + conversation_history,
     )
     assistant_message = response.choices[0].message.content
@@ -264,7 +264,7 @@ Use these memories to personalize your responses."""
         # Get response from OpenAI
         conversation_history.append({"role": "user", "content": user_input})
         response = openai_client.chat.completions.create(
-            model="gpt-4o",
+            model="gpt-6-luna",
             messages=[{"role": "system", "content": system_prompt}]
             + conversation_history,
         )

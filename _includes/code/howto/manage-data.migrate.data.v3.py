@@ -242,7 +242,7 @@ target_client.schema.create(
                 "vectorizer": "text2vec-openai",
                 "moduleConfig": {
                     "generative-openai": {
-                        "model": "gpt-3.5-turbo",
+                        "model": "gpt-5.6-terra",
                     }
                 },
                 "properties": [
@@ -336,7 +336,7 @@ target_client.schema.create(
                 "vectorizer": "text2vec-openai",
                 "moduleConfig": {
                     "generative-openai": {
-                        "model": "gpt-3.5-turbo",
+                        "model": "gpt-5.6-terra",
                     }
                 },
                 "properties": [
@@ -452,7 +452,7 @@ target_client.schema.create(
                 "vectorizer": "text2vec-openai",
                 "moduleConfig": {
                     "generative-openai": {
-                        "model": "gpt-3.5-turbo",
+                        "model": "gpt-5.6-terra",
                     }
                 },
                 "properties": [
@@ -541,7 +541,7 @@ target_client.schema.create(
                 "vectorizer": "text2vec-openai",
                 "moduleConfig": {
                     "generative-openai": {
-                        "model": "gpt-3.5-turbo",
+                        "model": "gpt-5.6-terra",
                     }
                 },
                 "properties": [

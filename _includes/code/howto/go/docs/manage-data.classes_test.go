@@ -533,7 +533,7 @@ func Test_ManageDataClasses(t *testing.T) {
 			Vectorizer:  "text2vec-openai",
 			ModuleConfig: map[string]interface{}{
 				"generative-openai": map[string]interface{}{
-					"model": "gpt-4o",
+					"model": "gpt-6-luna",
 				},
 			},
 		}

@@ -386,7 +386,7 @@ client.collections.create(
     vector_config=Configure.Vectors.text2vec_openai(),
     # highlight-start
     generative_config=Configure.Generative.openai(
-        model="gpt-4o"  # set your generative model (optional parameter)
+        model="gpt-6-luna"  # set your generative model (optional parameter)
     ),
     # highlight-end
 )

@@ -841,7 +841,7 @@ await client.collections.create({
   name: 'DemoCollection',
   // highlight-start
   generative: weaviate.configure.generative.openAI({
-    model: 'gpt-4-1106-preview',
+    model: 'gpt-5.6-sol',
   }),
   // highlight-end
   // Additional parameters not shown
@@ -857,7 +857,7 @@ await client.collections.create({
   // highlight-start
   generative: weaviate.configure.generative.openAI({
     // These parameters are optional
-    // model: 'gpt-4',
+    // model: 'gpt-5.6-sol',
     // frequencyPenalty: 0,
     // maxTokens: 500,
     // presencePenalty: 0,
@@ -875,7 +875,7 @@ response = await myCollection.generate.nearText("A holiday film", {
   groupedTask: "Write a tweet promoting these two movies",
   config: generativeParameters.openAI({
     // These parameters are optional
-    // model: 'gpt-4',
+    // model: 'gpt-5.6-sol',
     // frequencyPenalty: 0,
     // maxTokens: 500,
     // presencePenalty: 0,
@@ -935,7 +935,7 @@ await client.collections.create({
   // highlight-start
   generative: weaviate.configure.generative.openAI({
     // Setting the model and base_url is required
-    model: 'gpt-3.5-turbo',
+    model: 'gpt-5.6-terra',
     baseURL: 'http://kubeai/openai',
     // These parameters are optional
     // frequencyPenalty: 0,
@@ -955,7 +955,7 @@ response = await myCollection.generate.nearText("A holiday film", {
   groupedTask: "Write a tweet promoting these two movies",
   config: generativeParameters.openAI({
     // Setting the model and baseURL is required
-    model: 'gpt-3.5-turbo',
+    model: 'gpt-5.6-terra',
     baseURL: 'http://kubeai/openai',
     // These parameters are optional
     // frequencyPenalty: 0,

@@ -106,7 +106,7 @@ query_agent = MCPToolset(
     },
 )
 
-agent = Agent("openai:gpt-5", toolsets=[query_agent])
+agent = Agent("openai:gpt-6.1-sol", toolsets=[query_agent])
 
 
 async def main():
@@ -164,7 +164,7 @@ async def main():
     )
     tools = await client.get_tools()
 
-    agent = create_agent("openai:gpt-5", tools)
+    agent = create_agent("openai:gpt-6.1-sol", tools)
     response = await agent.ainvoke(
         {"messages": [{"role": "user", "content": "What are the most expensive blue t-shirts?"}]}
     )

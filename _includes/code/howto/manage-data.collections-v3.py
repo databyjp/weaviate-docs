@@ -417,7 +417,7 @@ class_obj = {
     # highlight-start
     "moduleConfig": {
         "generative-openai": {
-            "model": "gpt-4o"  # set your generative model (optional parameter)
+            "model": "gpt-6-luna"  # set your generative model (optional parameter)
         }
     }
     # highlight-end

@@ -148,7 +148,7 @@ What you know about this user:
 Tailor your response to the user's background and preferences."""
 
     response = openai_client.chat.completions.create(
-        model="gpt-4o",
+        model="gpt-6-luna",
         messages=[
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": query},

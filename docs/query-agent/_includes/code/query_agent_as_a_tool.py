@@ -176,7 +176,7 @@ def ask_weaviate_tool(query: str) -> str:
 # END LangchainTool
 
 # START LangchainBind
-llm = init_chat_model("gpt-4o", model_provider="openai")
+llm = init_chat_model("gpt-6-luna", model_provider="openai")
 llm_with_tools = llm.bind_tools([ask_weaviate_tool])
 # END LangchainBind
 
@@ -189,7 +189,7 @@ print(response.content)
 from llama_index.llms.openai import OpenAI
 from llama_index.core.agent.workflow import AgentWorkflow
 
-llm = OpenAI(model="gpt-4o-mini")
+llm = OpenAI(model="gpt-6-luna")
 
 workflow = AgentWorkflow.from_tools_or_functions(
     [ask_weaviate],

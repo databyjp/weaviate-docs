@@ -59,7 +59,7 @@ def naive_chat_openai():
 
         # Every call sends the ENTIRE conversation history
         response = openai_client.chat.completions.create(
-            model="gpt-4o",
+            model="gpt-6-luna",
             messages=messages,  # This list grows with every turn
         )
         assistant_message = response.choices[0].message.content
@@ -223,7 +223,7 @@ Relevant context from previous conversations:
 
         # Send only recent messages + memory context (not full history)
         response = openai_client.chat.completions.create(
-            model="gpt-4o",
+            model="gpt-6-luna",
             messages=[
                 {"role": "system", "content": system_prompt},
                 *recent_messages[-6:],  # Last 3 exchanges only

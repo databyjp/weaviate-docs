@@ -1218,7 +1218,7 @@ client.collections.create(
     "DemoCollection",
     # highlight-start
     generative_config=Configure.Generative.openai(
-        model="gpt-4-1106-preview"
+        model="gpt-5.6-sol"
     )
     # highlight-end
     # Additional parameters not shown
@@ -1236,14 +1236,14 @@ client.collections.create(
     # highlight-start
     generative_config=Configure.Generative.openai(
         # # These parameters are optional
-        # model="gpt-4",
+        # model="gpt-5.6-sol",
         # frequency_penalty=0,
         # max_tokens=500,
         # presence_penalty=0,
         # temperature=0.7,
         # top_p=0.7,
         # base_url="<custom_openai_url>",
-        # # For reasoning models such as the gpt-5 family:
+        # # For reasoning models such as gpt-6.1-sol:
         # reasoning_effort="medium",  # One of "minimal", "low", "medium", "high"
         # verbosity="medium",  # One of "low", "medium", "high"
     )
@@ -1268,7 +1268,7 @@ response = collection.generate.near_text(
     # highlight-start
     generative_provider=GenerativeConfig.openai(
         # # These parameters are optional
-        # model="gpt-4",
+        # model="gpt-5.6-sol",
         # frequency_penalty=0,
         # max_tokens=500,
         # presence_penalty=0,
@@ -1410,7 +1410,7 @@ client.collections.create(
     # highlight-start
     generative_config=Configure.Generative.openai(
         # Setting the model and base_url is required
-        model="gpt-3.5-turbo",
+        model="gpt-5.6-terra",
         base_url="http://kubeai/openai", # Your private KubeAI API endpoint
         # These parameters are optional
         # frequency_penalty=0,
@@ -1440,7 +1440,7 @@ response = collection.generate.near_text(
     # highlight-start
     generative_provider=GenerativeConfig.openai(
         # Setting the model and base_url is required
-        model="gpt-3.5-turbo",
+        model="gpt-5.6-terra",
         base_url="http://kubeai/openai", # Your private KubeAI API endpoint
         # These parameters are optional
         # frequency_penalty=0,

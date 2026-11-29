@@ -389,7 +389,7 @@ client.collections.create(
     "DemoCollection",
     generative_config=Configure.Generative.openai(
         # # These parameters are optional
-        # model="gpt-5-mini",
+        # model="gpt-6.1-terra",
         # temperature=0.7,
         # max_tokens=500,
         # frequency_penalty=0,

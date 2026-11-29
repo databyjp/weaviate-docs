@@ -6,7 +6,7 @@ import openai
 client = openai.OpenAI()
 
 response = client.responses.create(
-    model="gpt-4.1-mini",
+    model="gpt-6-luna",
     tools=[{
         "type": "web_search_preview",
         "search_context_size": "high",

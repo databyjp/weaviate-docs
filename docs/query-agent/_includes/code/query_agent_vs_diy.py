@@ -140,7 +140,7 @@ def plan_query(question: str, schema: list[dict]) -> Search:
         "Return a Search object with the filters, sort and limit needed to answer it."
     )
     completion = openai_client.beta.chat.completions.parse(
-        model="gpt-4o-mini",
+        model="gpt-6-luna",
         messages=[{"role": "user", "content": prompt}],
         response_format=Search,
     )
@@ -212,7 +212,7 @@ def compose_answer(question: str, objects: list) -> str:
         "Write a short, friendly answer using only the results above."
     )
     completion = openai_client.chat.completions.create(
-        model="gpt-4o-mini",
+        model="gpt-6-luna",
         messages=[{"role": "user", "content": prompt}],
     )
     return completion.choices[0].message.content

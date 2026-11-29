@@ -323,7 +323,7 @@ class ManageCollectionsTest {
     var config = client.collections.getConfig("Article").get();
     System.out.println("third: " + config);
     // assertThat(config.generativeModule().name()).isEqualTo("generative-cohere");
-    // assertThat(config.generativeModule().model()).isEqualTo("gpt-4o");
+    // assertThat(config.generativeModule().model()).isEqualTo("gpt-6-luna");
   }
 
   @Test

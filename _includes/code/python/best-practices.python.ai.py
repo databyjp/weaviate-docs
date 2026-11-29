@@ -240,7 +240,7 @@ client.collections.create(
     # This sets the default generative model for the collection
     # This setting is mutable. This setting can also be overridden at query time
     generative_config=Configure.Generative.openai(
-        model="gpt-4"  # Optional specific model
+        model="gpt-5.6-sol"  # Optional specific model
     ),
     properties=[
         Property(name="title", data_type=DataType.TEXT),
@@ -727,7 +727,7 @@ response = collection.generate.near_text(
     query="artificial intelligence",
     single_prompt="Summarize this article: {title}",
     generative_provider=GenerativeConfig.openai(
-        model="gpt-4",
+        model="gpt-5.6-sol",
         temperature=0.7
     ),
     limit=3
