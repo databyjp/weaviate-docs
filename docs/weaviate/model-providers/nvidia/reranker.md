@@ -172,6 +172,10 @@ Weaviate does not validate the model name, so you can set any model that your NV
 
 The server default is `nvidia/rerank-qa-mistral-4b`.
 
+:::caution The module default is past its support end
+The server default is `nvidia/rerank-qa-mistral-4b`. NVIDIA's model card ends support for it on 2026-08-24. Set `model` explicitly when you create a collection.
+:::
+
 See the [NVIDIA NIM API catalog](https://build.nvidia.com/models) for the list of available models.
 
 ## Further resources

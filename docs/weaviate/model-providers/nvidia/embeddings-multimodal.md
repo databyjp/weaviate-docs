@@ -298,6 +298,10 @@ Weaviate does not validate the model name, so you can set any model that your NV
 
 The server default is `nvidia/nvclip`.
 
+:::caution The module default is a discontinued model
+The server default is `nvidia/nvclip`. NVIDIA has discontinued NV-CLIP and it is no longer available. Set `model` explicitly when you create a collection.
+:::
+
 See the [NVIDIA NIM API catalog](https://build.nvidia.com/models) for the list of available models.
 
 ## Further resources

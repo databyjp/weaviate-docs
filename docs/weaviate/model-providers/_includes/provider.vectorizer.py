@@ -974,7 +974,6 @@ client.collections.create(
                 Multi2VecField(name="title", weight=0.1)
             ],
             # Further options
-            # model="nvidia/nvclip",
         )
     ],
     # highlight-end
