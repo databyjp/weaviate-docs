@@ -57,7 +57,7 @@ response = reviews.generate.near_text(
 # END TransformIndividualObjects
 
 assert len(response.objects) == 3
-assert len(response.objects[0].generated) > 10
+assert len(response.objects[0].generative.text) > 10
 
 # ListModules
 response = client.get_meta()
@@ -171,11 +171,11 @@ response = chunks.generate.fetch_objects(
 
 for o in response.objects:
     print(f"\n===== Object index: [{o.properties['chunk_index']}] =====")
-    print(o.generated)
+    print(o.generative.text)
 # END SinglePrompt
 
 assert len(response.objects) == 2
-assert len(response.objects[0].generated) > 10
+assert len(response.objects[0].generative.text) > 10
 
 
 # GroupedTask

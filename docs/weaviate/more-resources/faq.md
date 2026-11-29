@@ -500,7 +500,7 @@ In Weaviate Python client versions `4.16.0` to `4.16.3`, the following pattern w
 ```python
 client.collections.create(
     "CollectionName",
-    vector_config=Configure.Vectorizer.text2vec_cohere(),  # also applies to other vectorizers
+    vector_config=Configure.Vectors.text2vec_cohere(name="default_vector"),  # also applies to other vectorizers
 )
 ```
 
@@ -524,7 +524,7 @@ client.collections.create(
     properties=[
         Property(name="<property_name>", data_type=DataType.TEXT),
     ],
-    vector_config=Configure.Vectorizer.text2vec_cohere(),
+    vector_config=Configure.Vectors.text2vec_cohere(name="default_vector"),
     # Additional configuration not shown
 )
 ```
@@ -534,7 +534,8 @@ client.collections.create(
 ```python
 client.collections.create(
     "CollectionName",
-    vector_config=Configure.Vectorizer.text2vec_cohere(
+    vector_config=Configure.Vectors.text2vec_cohere(
+        name="default_vector",
         vectorize_collection_name=True
     ),
     # Additional configuration not shown

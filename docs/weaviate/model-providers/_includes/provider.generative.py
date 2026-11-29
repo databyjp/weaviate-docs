@@ -1613,7 +1613,7 @@ response = collection.generate.near_text(
 
 for obj in response.objects:
     print(obj.properties["title"])
-    print(f"Generated output: {obj.generated}")  # Note that the generated output is per object
+    print(f"Generated output: {obj.generative.text}")  # Note that the generated output is per object
 # END SinglePromptExample
 
 # START GroupedTaskExample

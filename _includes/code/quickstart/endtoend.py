@@ -129,12 +129,12 @@ try:
         single_prompt="Explain {answer} as you might to a five-year-old."
     )
 
-    print(response.objects[0].generated)  # Inspect the generated text
+    print(response.objects[0].generative.text)  # Inspect the generated text
     # END GenerativeSearchExample
 
     # ===== Test query responses =====
     assert len(response.objects) == 2
-    assert len(response.objects[0].generated) > 0
+    assert len(response.objects[0].generative.text) > 0
 
     # GenerativeSearchGroupedTaskExample
     questions = client.collections.use("Question")

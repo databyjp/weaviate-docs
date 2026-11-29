@@ -214,9 +214,9 @@ import VectorizationBehavior from '/_includes/vectorization.behavior.mdx';
 
 - `model`: The OpenAI model name or family. Defaults to `text-embedding-3-small`.
 - `dimensions`: The number of dimensions for the model.
-- `modelVersion`: The version string for the model.
-- `type`: The model type, either `text` or `code`.
-- `baseURL`: The URL to use (e.g. a proxy) instead of the default OpenAI URL.
+- `modelVersion` (Python: `model_version`): The version string for the model.
+- `type` (Python: `type_`): The model type, either `text` or `code`.
+- `baseURL` (Python: `base_url`): The URL to use (e.g. a proxy) instead of the default OpenAI URL.
 - `endpoint`: The API path that Weaviate appends to the base URL. Defaults to `/v1/embeddings`. Set it if an OpenAI-compatible service uses a different path.
 
 For how Weaviate combines `baseURL` and `endpoint` into a request URL, see [Header parameters](#header-parameters).

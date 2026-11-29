@@ -6,9 +6,9 @@ Unless specified otherwise in the collection definition, the default behavior is
 
 - Only vectorize properties that use the `text` or `text[]` data type (unless [skipped](/weaviate/manage-collections/vector-config#property-level-settings))
 - Sort properties in alphabetical (a-z) order before concatenating values
-- If `vectorizePropertyName` is `true` (`false` by default) prepend the property name to each property value
+- If `vectorize_property_name` is `true` (`false` by default) prepend the property name to each property value
 - Join the (prepended) property values with spaces
-- Prepend the collection name if `vectorizeClassName` is `true` (the default differs by integration — check this page's parameter table)
+- Prepend the collection name if `vectorize_collection_name` is `true` (the default differs by integration — see [vector configuration](/weaviate/manage-collections/vector-config))
 
 <br/>
 

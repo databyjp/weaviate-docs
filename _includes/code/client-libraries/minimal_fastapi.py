@@ -58,7 +58,7 @@ async def search(query: str) -> dict:
             {
                 "title": object.properties["title"],
                 "overview": object.properties["overview"],
-                "recommendation": object.generated,
+                "recommendation": object.generative.text,
             }
             for object in response.objects
         ]

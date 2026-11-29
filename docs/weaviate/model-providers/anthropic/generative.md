@@ -287,9 +287,9 @@ You can also supply images as a part of the input when performing retrieval augm
 
 #### Maximum output tokens
 
-Use the `maxTokens` parameter to set the maximum number of output tokens for the Anthropic Generative AI models. This parameter is separate from the maximum allowable input tokens, also called a "context window".
+Use the `maxTokens` parameter (Python: `max_tokens`) to set the maximum number of output tokens for the Anthropic Generative AI models. This parameter is separate from the maximum allowable input tokens, also called a "context window".
 
-For most models, the default `maxTokens` value is `4096`, which is the maximum, and the input (context window) size is `200,000`. The specific allowable values may vary between models. Refer to the [Anthropic documentation](https://platform.claude.com/docs/en/models/overview) for the latest information.
+For most models, the default `maxTokens` value (Python: `max_tokens`) is `4096`, which is the maximum, and the input (context window) size is `200,000`. The specific allowable values may vary between models. Refer to the [Anthropic documentation](https://platform.claude.com/docs/en/models/overview) for the latest information.
 
 #### Base URL
 

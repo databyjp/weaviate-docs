@@ -61,7 +61,7 @@ try:
     )
 
     for o in response.objects:
-        print(o.generated)  # "Single prompt" generations are attributes of each object
+        print(o.generative.text)  # "Single prompt" generations are attributes of each object
         print(o.properties)  # To inspect the retrieved object
 finally:
     client.close()
