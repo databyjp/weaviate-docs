@@ -92,7 +92,7 @@ Provide the API key to Weaviate using one of the following methods:
 
 [Configure a Weaviate index](../../manage-collections/vector-config.mdx#specify-a-vectorizer) as follows to use an Azure OpenAI embedding model:
 
-To select the model, specify the Azure resource name.
+To select the model, specify the Azure deployment ID. The resource name determines the endpoint (`https://<resource name>.openai.azure.com`); both are required.
 
 <Tabs className="code" groupId="languages">
   <TabItem value="py" label="Python">

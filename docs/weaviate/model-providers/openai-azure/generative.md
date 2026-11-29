@@ -85,7 +85,7 @@ import MutableGenerativeConfig from '/_includes/mutable-generative-config.md';
 
 [Configure a Weaviate index](../../manage-collections/generative-reranker-models.mdx#specify-a-generative-model-integration) as follows to use an OpenAI Azure generative model.
 
-To select the model, specify the Azure resource name.
+To select the model, specify the Azure deployment ID. The resource name determines the endpoint (`https://<resource name>.openai.azure.com`); both are required.
 
 <Tabs className="code" groupId="languages">
   <TabItem value="py" label="Python">
