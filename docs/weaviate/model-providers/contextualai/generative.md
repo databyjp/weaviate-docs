@@ -201,6 +201,7 @@ Aside from setting the default model provider when creating the collection, you 
 You can provide the API key as well as some optional parameters at runtime through additional headers in the request. The following headers are available:
 
 - `X-ContextualAI-Api-Key`: The Contextual AI API key.
+- `X-ContextualAI-Baseurl`: The base URL to use (e.g. a proxy) instead of the default Contextual AI URL.
 
 Any additional headers provided at runtime will override the existing Weaviate configuration.
 

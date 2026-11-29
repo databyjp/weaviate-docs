@@ -7,7 +7,7 @@ import weaviate from '@weaviate/node'
 const anthropicApiKey = process.env.ANTHROPIC_API_KEY || '';  // Replace with your inference API key
 // END AnthropicInstantiation
 // START AnyscaleInstantiation
-const anyscaleApiKey = process.env.ANYSCALE_API_KEY || '';  // Replace with your inference API key
+const anyscaleApiKey = process.env.ANYSCALE_APIKEY || '';  // Replace with your inference API key
 // END AnyscaleInstantiation
 // START AWSInstantiation
 const aws_access_key = process.env.AWS_ACCESS_KEY || '';  // Replace with your AWS access key

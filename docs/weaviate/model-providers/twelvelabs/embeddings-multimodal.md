@@ -93,7 +93,7 @@ The `X-Twelvelabs-Baseurl` header is optional. It overrides the base URL that is
 
 [Configure a Weaviate index](../../manage-collections/vector-config.mdx#specify-a-vectorizer) as follows to use a TwelveLabs embedding model.
 
-Name the properties that hold your text in `textFields`, and the properties that hold your base64 encoded images in `imageFields`. Set at least one of the two. A collection that names no fields cannot produce a vector, and inserts into it fail with a `more than one embedding found for object` error.
+Name the properties that hold your text in `textFields`, and the properties that hold your base64 encoded images in `imageFields`. Set at least one of the two. A collection that names no fields is rejected at class creation with a `textFields or imageFields setting needs to be present` error.
 
 <Tabs className="code" groupId="languages">
   <TabItem value="py" label="Python">

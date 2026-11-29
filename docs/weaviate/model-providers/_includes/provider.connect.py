@@ -14,7 +14,7 @@ anthropic_key = os.getenv("ANTHROPIC_API_KEY")
 # END AnthropicInstantiation
 # START AnyscaleInstantiation
 # Recommended: save sensitive data as environment variables
-anyscale_key = os.getenv("ANYSCALE_API_KEY")
+anyscale_key = os.getenv("ANYSCALE_APIKEY")
 # END AnyscaleInstantiation
 # START AWSInstantiation
 # Recommended: save sensitive data as environment variables

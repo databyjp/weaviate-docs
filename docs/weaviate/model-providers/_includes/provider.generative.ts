@@ -472,7 +472,6 @@ await client.collections.create({
     // maxTokens: 500,
     // temperature: 0.7,
     // topP: 0.7,
-    // topK: 0.1
   }),
   // highlight-end
   // Additional parameters not shown
