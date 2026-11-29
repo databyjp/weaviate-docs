@@ -345,7 +345,7 @@ class ManageCollectionsTest {
   void testModuleSettings() throws IOException {
     // START ModuleSettings
     client.collections.create("Article", col -> col.vectorConfig(
-        VectorConfig.text2vecCohere(c -> c.model("embed-multilingual-v2.0"))));
+        VectorConfig.text2vecCohere(c -> c.model("embed-v4.0"))));
     // END ModuleSettings
   }
 

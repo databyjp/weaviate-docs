@@ -552,7 +552,7 @@ client.collections.create(
     "Article",
     # highlight-start
     vector_config=Configure.Vectors.text2vec_cohere(
-        model="embed-multilingual-v2.0", vectorize_collection_name=True
+        model="embed-v4.0", vectorize_collection_name=True
     ),
     # highlight-end
 )
@@ -564,7 +564,7 @@ config = collection.config.get()
 assert config.vector_config["default"].vectorizer.vectorizer == "text2vec-cohere"
 assert (
     config.vector_config["default"].vectorizer.model["model"]
-    == "embed-multilingual-v2.0"
+    == "embed-v4.0"
 )
 
 # ====================================

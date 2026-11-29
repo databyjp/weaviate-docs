@@ -304,7 +304,7 @@ await client.collections.create({
   name: 'Article',
   // highlight-start
   vectorizers: vectors.text2VecCohere({
-    model: 'embed-multilingual-v2.0',
+    model: 'embed-v4.0',
   }),
   // highlight-end
 })
@@ -316,7 +316,7 @@ result = await client.collections.use(collectionName).config.get()
 assert.equal(result.vectorizers.default.vectorizer.name, 'text2vec-cohere');
 assert.equal(
   result.vectorizers.default.vectorizer.config.model,
-  'embed-multilingual-v2.0'
+  'embed-v4.0'
 );
 
 // ====================================

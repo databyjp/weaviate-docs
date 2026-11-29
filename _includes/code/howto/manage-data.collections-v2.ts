@@ -286,7 +286,7 @@ const classWithModuleSettings = {
     'text2vec-cohere': {
       // this must match the vectorizer used
       vectorizeClassName: true,
-      model: 'embed-multilingual-v2.0',
+      model: 'embed-v4.0',
     },
   },
   // highlight-end
@@ -303,7 +303,7 @@ result = await client.schema
 assert.equal(result.vectorizer, 'text2vec-cohere');
 assert.equal(
   result.moduleConfig['text2vec-cohere']['model'],
-  'embed-multilingual-v2.0'
+  'embed-v4.0'
 );
 
 // Delete the class to recreate it

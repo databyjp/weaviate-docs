@@ -206,7 +206,7 @@ func Test_ManageDataClasses(t *testing.T) {
 			Vectorizer:  "text2vec-cohere",
 			ModuleConfig: map[string]interface{}{
 				"text2vec-cohere": map[string]interface{}{
-					"model":              "embed-multilingual-v2.0",
+					"model":              "embed-v4.0",
 					"vectorizeClassName": true,
 				},
 			},

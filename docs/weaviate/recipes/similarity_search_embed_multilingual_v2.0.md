@@ -56,7 +56,7 @@ client.collections.create(
     name="JeopardyQuestion",
 
     vector_config=wc.Configure.Vectors.text2vec_cohere( # specify the vectorizer and model type you"re using
-        model="embed-multilingual-v2.0",                       # defaults to embed-multilingual-v2.0 if not set
+        model="embed-v4.0",                       # defaults to embed-multilingual-v3.0 if not set
     ),
 
     properties=[ # defining properties (data schema) is optional
