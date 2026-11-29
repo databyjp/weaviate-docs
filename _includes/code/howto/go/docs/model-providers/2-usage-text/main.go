@@ -496,7 +496,7 @@ func main() {
 				Vectorizer: map[string]interface{}{
 					"text2vec-jinaai": map[string]interface{}{
 						"properties": []string{"title"},
-						"model":      "jina-embeddings-v3",
+						"model":      "jina-embeddings-v4",
 					},
 				},
 			},
@@ -529,7 +529,7 @@ func main() {
 				Vectorizer: map[string]interface{}{
 					"text2vec-jinaai": map[string]interface{}{
 						"properties": []string{"title"},
-						"model":      "jina-embeddings-v3",
+						"model":      "jina-embeddings-v4",
 						"dimensions": 512, // e.g. 1024, 512, 256 (only applicable for some models)
 					},
 				},

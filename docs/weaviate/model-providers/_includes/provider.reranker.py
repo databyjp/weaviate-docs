@@ -116,7 +116,7 @@ client.collections.create(
     "DemoCollection",
     # highlight-start
     reranker_config=Configure.Reranker.jinaai(
-        model="jina-reranker-v2-base-multilingual"
+        model="jina-reranker-v3.5"
     )
     # highlight-end
     # Additional parameters not shown

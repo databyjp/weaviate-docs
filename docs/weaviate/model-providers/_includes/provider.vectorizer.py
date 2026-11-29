@@ -553,7 +553,7 @@ client.collections.create(
         Configure.Vectors.text2vec_jinaai(
             name="title_vector",
             source_properties=["title"],
-            model="jina-embeddings-v3",
+            model="jina-embeddings-v4",
         )
     ],
     # highlight-end
@@ -574,7 +574,7 @@ client.collections.create(
             name="title_vector",
             source_properties=["title"],
             # Further options
-            # model="jina-embeddings-v3",
+            # model="jina-embeddings-v4",
             # dimensions=512,  # e.g. 1024, 256, 64  (only applicable for some models)
         )
     ],

@@ -77,7 +77,7 @@ await client.collections.create({
   name: 'DemoCollection',
   // highlight-start
   reranker: weaviate.configure.reranker.jinaai({
-    model: 'jina-reranker-v2-base-multilingual',
+    model: 'jina-reranker-v3.5',
   }),
   // highlight-end
 });

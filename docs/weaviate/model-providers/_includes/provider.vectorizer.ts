@@ -602,7 +602,7 @@ await client.collections.create({
     weaviate.configure.vectors.text2VecJinaAI({
       name: 'title_vector',
       sourceProperties: ['title'],
-      model: 'jina-embeddings-v3'
+      model: 'jina-embeddings-v4'
     }),
   ],
   // highlight-end
@@ -626,7 +626,7 @@ await client.collections.create({
     weaviate.configure.vectors.text2VecJinaAI({
       name: 'title_vector',
       sourceProperties: ['title'],
-      // model: 'jina-embeddings-v3-small-en'
+      // model: 'jina-embeddings-v4'
       // dimensions: 512,  // e.g. 1024, 256, 64  Support for this parameter is coming soon (Only applicable for some models)
     },
     ),
