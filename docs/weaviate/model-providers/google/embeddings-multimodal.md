@@ -162,7 +162,7 @@ The following examples show how to configure Google-specific options.
 - `location` (Required): e.g. `"us-central1"`
 - `projectId` (Only required if using Vertex AI): e.g. `cloud-large-language-models`
 - `apiEndpoint` (Optional): e.g. `us-central1-aiplatform.googleapis.com`
-- `modelId` (Optional): e.g. `gemini-embedding-2`, `multimodalembedding@001`
+- `modelId` (Optional): e.g. `gemini-embedding-2`
 - `dimensions` (Optional): For `multimodalembedding@001`: `128`, `256`, `512`, or `1408` (default `1408`). For `gemini-embedding-2`: `3072` (default).
 
 :::info Audio support (added in `v1.37`)

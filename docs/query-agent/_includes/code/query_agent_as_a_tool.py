@@ -51,7 +51,7 @@ You are connected to a database that has Weaviate blog posts.
 How do I deploy Weaviate with Docker?
 """
 
-chat = client.chats.create(model="gemini-2.0-flash", config=config)
+chat = client.chats.create(model="gemini-4-hydrogen", config=config)
 response = chat.send_message(prompt)
 print(response.text)
 # END GeminiAsk
@@ -66,7 +66,7 @@ client = genai.Client(
     location=os.getenv("GOOGLE_CLOUD_REGION"),
 )
 
-MODEL_ID = "gemini-2.0-flash-001"  # any Model Garden model that supports function calling
+MODEL_ID = "gemini-3.5-flash-lite"  # any Model Garden model that supports function calling
 # END VertexClient
 
 # START VertexAsk

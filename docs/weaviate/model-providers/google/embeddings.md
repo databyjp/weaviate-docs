@@ -230,7 +230,7 @@ import VectorizationBehavior from '/_includes/vectorization.behavior.mdx';
 The following examples show how to configure Google-specific options.
 
 **Google AI Studio (Gemini API) parameters:**
-- `modelId` (Optional): e.g. `gemini-embedding-001`
+- `modelId` (Optional): e.g. `gemini-embedding-2`
 - `dimensions` (Optional): The length of the returned vector. Default: `768`
 - `taskType` (Optional): What the embeddings are for. Default: `RETRIEVAL_QUERY`
 
@@ -238,7 +238,7 @@ The following examples show how to configure Google-specific options.
 - `projectId` (Required): Your Google Cloud project ID, e.g. `cloud-large-language-models`
 - `location` (Optional): The Google Cloud region to send requests to, e.g. `europe-west1`.
 - `apiEndpoint` (Optional): Regional endpoint, e.g. `us-central1-aiplatform.googleapis.com`
-- `modelId` (Optional): e.g. `gemini-embedding-001`, `text-embedding-005`
+- `modelId` (Optional): e.g. `gemini-embedding-2`
 - `dimensions` (Optional): The length of the returned vector. Default: `768`
 - `taskType` (Optional): What the embeddings are for. Default: `RETRIEVAL_QUERY`
 

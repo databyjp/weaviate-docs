@@ -289,7 +289,7 @@ func main() {
 				Vectorizer: map[string]interface{}{
 					"text2vec-google": map[string]interface{}{
 						"projectId": "<google-cloud-project-id>",
-						"modelId":   "gemini-embedding-001", // (Optional) To manually set the model ID
+						"modelId":   "gemini-embedding-2", // (Optional) To manually set the model ID
 					},
 				},
 			},
@@ -323,7 +323,7 @@ func main() {
 					"text2vec-google": map[string]interface{}{
 						"properties":  []string{"title"},
 						"apiEndpoint": "generativelanguage.googleapis.com",
-						"modelId":     "gemini-embedding-001", // (Optional) To manually set the model ID
+						"modelId":     "gemini-embedding-2", // (Optional) To manually set the model ID
 					},
 				},
 			},
