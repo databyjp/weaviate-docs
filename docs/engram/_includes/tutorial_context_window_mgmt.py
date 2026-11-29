@@ -28,7 +28,7 @@ def naive_chat_anthropic():
 
         # Every call sends the ENTIRE conversation history
         response = anthropic_client.messages.create(
-            model="claude-sonnet-4-5-20250929",
+            model="claude-sonnet-5-5",
             max_tokens=1024,
             system="You are a helpful assistant.",
             messages=messages,  # This list grows with every turn
@@ -164,7 +164,7 @@ Relevant context from previous conversations:
 
         # Send only recent messages + memory context (not full history)
         response = anthropic_client.messages.create(
-            model="claude-sonnet-4-5-20250929",
+            model="claude-sonnet-5-5",
             max_tokens=1024,
             system=system_prompt,
             messages=recent_messages[-6:],  # Last 3 exchanges only

@@ -120,7 +120,7 @@ What you know about this user:
 Tailor your response to the user's background and preferences."""
 
     response = anthropic_client.messages.create(
-        model="claude-sonnet-4-5-20250929",
+        model="claude-sonnet-5-5",
         max_tokens=1024,
         system=system_prompt,
         messages=[{"role": "user", "content": query}],

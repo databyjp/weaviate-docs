@@ -40,6 +40,7 @@ As of July 2025, we've seen these models perform well for code generation. (Asse
 - Google `gemini-2.5-flash`
 
 If you are using the Python client library, we recommend that you try out one of the above models to see if it performs well for your use case.
+Note that `claude-sonnet-4-20250514` was retired by Anthropic on 2026-06-15. Anthropic recommends `claude-sonnet-5-5` as its replacement.
 
 Although none of these models performed perfectly at zero-shot code generation tasks (i.e. with only a description of the task), they were able to generate correct code most of the time when provided with in-context examples.
 
@@ -66,6 +67,7 @@ If the above code examples are not sufficient, you can try the following:
 
 :::tip Small models
 Generally, smaller models don't perform as well at zero-shot code generation tasks. But we have found Anthropic's `claude-3-5-haiku-20241022` and OpenAI's `gpt-4.1` / `gpt-4.1-mini` models to be quite good at generating code when provided with in-context examples.
+Note that `claude-3-5-haiku-20241022` was retired by Anthropic on 2026-02-19. Anthropic recommends `claude-haiku-4-5-20251001` as its replacement.
 :::
 
 ## General tips

@@ -19,7 +19,7 @@ def chat_anthropic(
 ):
     conversation_history.append({"role": "user", "content": user_message})
     response = anthropic_client.messages.create(
-        model="claude-sonnet-4-5-20250929",
+        model="claude-sonnet-5-5",
         max_tokens=1024,
         system=system_prompt,
         messages=conversation_history,
@@ -204,7 +204,7 @@ Use these memories to personalize your responses."""
         # Get response from Claude
         conversation_history.append({"role": "user", "content": user_input})
         response = anthropic_client.messages.create(
-            model="claude-sonnet-4-5-20250929",
+            model="claude-sonnet-5-5",
             max_tokens=1024,
             system=system_prompt,
             messages=conversation_history,

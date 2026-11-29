@@ -664,7 +664,7 @@ client.collections.create(
     # highlight-start
     generative_config=Configure.Generative.custom(
         module_name="generative-anthropic",
-        module_config={"model": "claude-3-5-sonnet-20240620"}
+        module_config={"model": "claude-sonnet-5-5"}
     )
     # highlight-end
     # Additional parameters not shown
